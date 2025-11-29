@@ -1,0 +1,21 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "ignoreExportsUsedInFile": {
+    "interface": true,
+    "type": true
+  },
+  "paths": {
+    "@/*": ["./src/*"]
+  },
+  "entry": [
+    "src/entrypoints/background.ts",
+    "src/entrypoints/content.ts",
+    "src/entrypoints/popup/main.ts"
+  ],
+  "ignore": ["wxt.config.ts"],
+  "ignoreDependencies": ["@wxt-dev/module-vue"],
+  "tags": ["-lintignore"],
+  "vue": {
+    "config": ["vue.config.{js,ts,mjs}"]
+  }
+}

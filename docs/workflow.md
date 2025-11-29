@@ -17,19 +17,23 @@
    ```shell
    pnpm format
    ```
-6. 変更確認
+6. knip
+   ```shell
+   pnpn knip
+   ```
+7. 変更確認
    ```shell
    git status
    ```
-7. ステージング
+8. ステージング
    ```shell
    git add -i
    ```
-8. コードレビュー
+9. コードレビュー
    ```shell
    coderabbit review --plain
    ```
-9. コミット
-   ```shell
-   git commit -m '<message>'
-   ```
+10. コミット
+    ```shell
+    git commit -m '<message>'
+    ```

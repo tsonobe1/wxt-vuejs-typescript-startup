@@ -5,3 +5,5 @@ coverage
 .husky/_
 **/.wxt/**
 **/.idea/**
+package.json
+pnpm-lock.yaml
