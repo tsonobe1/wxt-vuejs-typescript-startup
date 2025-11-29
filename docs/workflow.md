@@ -1,4 +1,5 @@
 # Workflow
+
 1. 開発
 2. 動作確認
    ```shell
@@ -20,16 +21,15 @@
    ```shell
    git status
    ```
-4. ステージング
+7. ステージング
    ```shell
    git add -i
    ```
-5. コードレビュー
+8. コードレビュー
    ```shell
    coderabbit review --plain
    ```
-6. コミット
+9. コミット
    ```shell
    git commit -m '<message>'
    ```
-   
